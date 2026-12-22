@@ -1,10 +1,10 @@
 # Editor de reels com régua
 
-[![Editor de reels com régua](guia/assets/banner.jpg)](https://inematds.github.io/editor-de-reels/guia/)
+[![Editor de reels com régua](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-editor-de-reels/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guia de uso: **https://inematds.github.io/editor-de-reels/guia/** · 🛠️ [Construir do zero (PLAYBOOK)](PLAYBOOK.md)
+📖 Guia de uso: **https://linnoff88-dev.github.io/arckhe-editor-de-reels/guia/** · 🛠️ [Construir do zero (PLAYBOOK)](PLAYBOOK.md)
 
 ## O que é
 
@@ -18,7 +18,7 @@ Tudo local e grátis.
 ## Comece pedindo à IA
 
 ```
-Baixe https://github.com/inematds/editor-de-reels, leia o README e a skill em skill/editor-de-reels/SKILL.md,
+Baixe https://github.com/linnoff88-dev/arckhe-editor-de-reels, leia o README e a skill em skill/arckhe-editor-de-reels/SKILL.md,
 rode os testes e me diga o que falta instalar. Não instale nada sem o meu ok. Depois crie a minha pasta de
 regras e me ajude a escrever o meu estilo.md a partir de 2 a 4 capturas de vídeos de que eu gosto.
 ```
@@ -56,12 +56,12 @@ Provas em [`exemplo/prova/`](exemplo/prova/) e vídeos leves em [`guia/assets/`]
 Node + HyperFrames (para animar os gráficos), Claude Code. Sem bibliotecas Python extras: o kit usa só a biblioteca padrão.
 
 ```bash
-git clone https://github.com/inematds/editor-de-reels && cd editor-de-reels
+git clone https://github.com/linnoff88-dev/arckhe-editor-de-reels && cd editor-de-reels
 python3 -m unittest -v          # 10 testes com mídia sintética gerada pelo ffmpeg
 python3 -m kit --help
 ```
 
-Para usar a skill no Claude Code: copie `skill/editor-de-reels/` para `~/.claude/skills/` (ou para `.claude/skills/` do seu projeto)
+Para usar a skill no Claude Code: copie `skill/arckhe-editor-de-reels/` para `~/.claude/skills/` (ou para `.claude/skills/` do seu projeto)
 e diga "edita este bruto". A skill chama o kit a partir da raiz deste repo.
 
 ### Comandos
@@ -97,8 +97,8 @@ Código de saída: 0 = APROVADO, 1 = REPROVADO (dá para usar em script).
 | `kit/som.py` | paleta de 8 efeitos por código, mix com ducking, master em duas passadas |
 | `kit/revisao.py` | folhas de revisão, "nada parado", tela congelada/preta/flash, patch com fundido |
 | `kit/regras.py` | regras.md + notas.md (uma nota reescreve uma regra) e o portão entre as fases |
-| `skill/editor-de-reels/SKILL.md` | a skill do Claude Code que conduz os 6 trabalhos |
-| `modelos/estilo.md` | modelo de look (exemplo: o look do INEMA) |
+| `skill/arckhe-editor-de-reels/SKILL.md` | a skill do Claude Code que conduz os 6 trabalhos |
+| `modelos/estilo.md` | modelo de look (exemplo: o look do ARCKHÉ AI) |
 | `exemplo/` | mapas v1/v2, gráficos v1/v2, regras e provas da demo |
 | `tests/test_kit.py` | testes: corte, repetição, ritmo, look, variante de cor, paleta+mix+master, folhas, tela parada, patch, regras, portão |
 
@@ -124,4 +124,4 @@ O editor nunca publica: o MP4 final fica na sua pasta.
 
 ## Licença
 
-MIT. Feito por INEMA.CLUB · https://inema.club
+MIT. Feito por ARCKHÉ AI · https://github.com/linnoff88-dev/arckhe-editor-de-reels

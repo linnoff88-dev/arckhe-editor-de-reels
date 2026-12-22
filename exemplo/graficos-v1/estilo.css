@@ -5,7 +5,7 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
   font-family:'Sora',sans-serif;font-weight:800;font-size:64px;line-height:1.05;text-align:center}
 .card b{color:#8b5cf6}
 .num{font-size:150px;color:#8b5cf6;display:block}
-.chip{background:#8b5cf6;color:#1a1206;border-radius:999px;padding:22px 48px;font-family:'JetBrains Mono',monospace;
+.chip{background:#8b5cf6;color:#0a0a14;border-radius:999px;padding:22px 48px;font-family:'JetBrains Mono',monospace;
   font-weight:600;font-size:28px}
 .rotulo{font-family:Inter,sans-serif;position:absolute;left:60px;top:120px;background:#0c0c10;color:#e9e9ee;border:3px solid #8b5cf6;border-radius:16px;
   padding:12px 26px;font-family:'JetBrains Mono',monospace;font-size:24px;color:#c4b5fd}

@@ -39,7 +39,7 @@ editor-de-reels/
 │   ├── som.py             trabalho 5: paleta por código, mix com ducking, master
 │   ├── revisao.py         trabalho 6: folhas, nada parado, patch
 │   └── regras.py          regras que aprendem + portão entre fases
-├── skill/editor-de-reels/SKILL.md   a skill que o Claude Code segue
+├── skill/arckhe-editor-de-reels/SKILL.md   a skill que o Claude Code segue
 ├── modelos/estilo.md      modelo de look (bloco ```look lido pela régua)
 ├── exemplo/               mapas, gráficos v1 (errado) e v2 (certo), regras, provas da demo
 ├── tests/test_kit.py      10 testes com mídia sintética
@@ -52,7 +52,7 @@ editor-de-reels/
 ### Passo 1 — Pasta e pacote 🧠
 Objetivo: um pacote Python que roda com `python3 -m kit`.
 ```bash
-mkdir -p ~/projetos/editor-de-reels/{kit,tests,modelos,exemplo,skill/editor-de-reels} && cd ~/projetos/editor-de-reels
+mkdir -p ~/projetos/arckhe-editor-de-reels/{kit,tests,modelos,exemplo,skill/editor-de-reels} && cd ~/projetos/editor-de-reels
 git init -b main && touch kit/__init__.py
 ```
 Conferência: `ls kit → __init__.py`
@@ -140,7 +140,7 @@ Arquivo: `tests/test_kit.py`: gera vídeo e som com `lavfi` (cor, `testsrc2`, to
 (reprova o errado, aprova o certo). Conferência: `python3 -m unittest -v → Ran 10 tests … OK`
 
 ### Passo 11 — A skill do agente 🧠🤖
-Arquivo: `skill/editor-de-reels/SKILL.md`: a ordem dos 6 trabalhos, o que o agente não faz (gravar, decidir a
+Arquivo: `skill/arckhe-editor-de-reels/SKILL.md`: a ordem dos 6 trabalhos, o que o agente não faz (gravar, decidir a
 mensagem, publicar, passar de portão sem sim) e os 4 passos de uma nota. Copie para `~/.claude/skills/`.
 Conferência: no Claude Code, digite `/` → aparece `editor-de-reels`.
 

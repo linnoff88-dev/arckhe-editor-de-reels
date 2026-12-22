@@ -1,10 +1,10 @@
 # Editor con medidor
 
-[![Editor con medidor](guia/assets/banner-es.jpg)](https://inematds.github.io/editor-de-reels/guia/es/)
+[![Editor con medidor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-editor-de-reels/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guía de uso: **https://inematds.github.io/editor-de-reels/guia/es/** · 🛠️ [Construir desde cero (PLAYBOOK) (en portugués)](PLAYBOOK.md)
+📖 Guía de uso: **https://linnoff88-dev.github.io/arckhe-editor-de-reels/guia/es/** · 🛠️ [Construir desde cero (PLAYBOOK) (en portugués)](PLAYBOOK.md)
 
 ## Qué es
 
@@ -18,7 +18,7 @@ Todo se ejecuta en local y es gratis.
 ## Empieza pidiéndole a la IA
 
 ```
-Descarga https://github.com/inematds/editor-de-reels, lee el README y la skill en skill/editor-de-reels/SKILL.md,
+Descarga https://github.com/linnoff88-dev/arckhe-editor-de-reels, lee el README y la skill en skill/arckhe-editor-de-reels/SKILL.md,
 ejecuta las pruebas y dime qué falta instalar. No instales nada sin mi visto bueno. Después crea mi carpeta de
 reglas y ayúdame a escribir mi estilo.md a partir de 2 a 4 capturas de vídeos que me gustan.
 ```
@@ -56,12 +56,12 @@ Pruebas en [`exemplo/prova/`](exemplo/prova/) y vídeos ligeros en [`guia/assets
 Node + HyperFrames (para animar los gráficos) y Claude Code. El kit usa únicamente la biblioteca estándar de Python.
 
 ```bash
-git clone https://github.com/inematds/editor-de-reels && cd editor-de-reels
+git clone https://github.com/linnoff88-dev/arckhe-editor-de-reels && cd editor-de-reels
 python3 -m unittest -v          # 10 pruebas con archivos multimedia sintéticos generados por ffmpeg
 python3 -m kit --help
 ```
 
-Para usar la skill en Claude Code, copia `skill/editor-de-reels/` a `~/.claude/skills/` (o a `.claude/skills/` de tu proyecto)
+Para usar la skill en Claude Code, copia `skill/arckhe-editor-de-reels/` a `~/.claude/skills/` (o a `.claude/skills/` de tu proyecto)
 y di «edita este vídeo en bruto». La skill ejecuta el kit desde la raíz de este repositorio.
 
 ### Comandos
@@ -97,8 +97,8 @@ Los códigos de salida se pueden usar en scripts (0 = APROBADO, 1 = REPROVADO).
 | `kit/som.py` | paleta de 8 efectos identificados por código, mezcla con ducking y masterización en dos pasadas |
 | `kit/revisao.py` | hojas de revisión, detección de imágenes estáticas o congeladas, pantallas negras y destellos, y parche con fundido |
 | `kit/regras.py` | regras.md + notas.md (una nota reescribe una regla) y aprobación entre fases |
-| `skill/editor-de-reels/SKILL.md` | la skill de Claude Code que guía las 6 tareas |
-| `modelos/estilo.md` | plantilla de look (el look de INEMA como ejemplo) |
+| `skill/arckhe-editor-de-reels/SKILL.md` | la skill de Claude Code que guía las 6 tareas |
+| `modelos/estilo.md` | plantilla de look (el look de ARCKHÉ AI como ejemplo) |
 | `exemplo/` | mapas v1/v2, gráficos v1/v2, reglas y pruebas de la demostración |
 | `tests/test_kit.py` | pruebas de corte, repeticiones, ritmo, look, variante de color, paleta, mezcla, masterización, hojas, imagen estática, parche, reglas y aprobación entre fases |
 
@@ -124,4 +124,4 @@ El MP4 final se guarda en tu carpeta.
 
 ## Licencia
 
-MIT. Hecho por INEMA.CLUB · https://inema.club
+MIT. Hecho por ARCKHÉ AI · https://arckhe

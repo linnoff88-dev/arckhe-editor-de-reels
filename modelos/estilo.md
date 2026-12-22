@@ -4,7 +4,7 @@ Escreva em palavras como os seus vídeos parecem. Melhor ainda: mostre ao Claude
 de que você gosta, deixe ele descrever e corrija o que ele errar. O que fica embaixo, no bloco `look`, é o
 que os scripts leem.
 
-**Exemplo (o look do INEMA):** fundo quase preto, texto claro, um amarelo só como acento (a palavra-chave
+**Exemplo (o look do ARCKHÉ AI):** fundo quase preto, texto claro, um amarelo só como acento (a palavra-chave
 do título, o número, a ficha que acende). Títulos em Sora bem grossa; rótulos, comandos e contadores em
 JetBrains Mono. Legenda na altura do peito, caixa escura, a palavra falada em amarelo.
 
